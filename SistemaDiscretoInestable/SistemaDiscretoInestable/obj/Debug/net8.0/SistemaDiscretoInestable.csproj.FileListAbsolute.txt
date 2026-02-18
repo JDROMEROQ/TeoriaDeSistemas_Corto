@@ -1,0 +1,14 @@
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\bin\Debug\net8.0\SistemaDiscretoInestable.exe
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\bin\Debug\net8.0\SistemaDiscretoInestable.deps.json
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\bin\Debug\net8.0\SistemaDiscretoInestable.runtimeconfig.json
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\bin\Debug\net8.0\SistemaDiscretoInestable.dll
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\bin\Debug\net8.0\SistemaDiscretoInestable.pdb
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.AssemblyInfoInputs.cache
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.AssemblyInfo.cs
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.csproj.CoreCompileInputs.cache
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.dll
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\refint\SistemaDiscretoInestable.dll
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.pdb
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\SistemaDiscretoInestable.genruntimeconfig.cache
+C:\Users\dagua\source\repos\SistemaDiscretoInestable\obj\Debug\net8.0\ref\SistemaDiscretoInestable.dll
